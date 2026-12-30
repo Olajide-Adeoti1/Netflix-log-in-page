@@ -1,0 +1,98 @@
+.container {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url(assets/NG-en-20261019-TRIFECTA-perspective_a40372fb-3d3b-4089-b425-24ebd890a2ce_large.jpg);
+  background-size: cover;
+  min-height: 100vh;
+  background-repeat: no-repeat;
+}
+
+body {
+  margin: 0%;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px;
+  align-items: center;
+}
+
+nav img {
+  width: 200px;
+  height: auto;
+  display: block;
+  position: relative;
+  left: 75px;
+  top: -50px;
+}
+
+nav button {
+  width: 70px;
+  background-color: red;
+  color: white;
+  position: relative;
+  right: 100px;
+  top: -55px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: none;
+}
+h1 {
+  color: white;
+  font-size: 65px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+h3 {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+  margin-top: 10px;
+}
+h6 {
+  color: white;
+  font-size: 17px;
+  text-align: center;
+  margin-bottom: 10px;
+  margin-right: 100px;
+  margin-left: 65px;
+  /* letter-spacing: 1px; */
+}
+.email-section {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 0;
+  margin-top: 0;
+  margin-right: 30px;
+}
+
+.email-section input {
+  width: 350px;
+  height: 55px;
+  box-sizing: border-box;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.501);
+  /* border-radius: 10px; */
+  padding: 10px;
+  border-radius: 5px;
+  color: white;
+  font-size: 15px;
+  /* transform: translateX(-35px); */
+  border-collapse: collapse;
+  position: relative;
+  right: 10px;
+}
+.email-section button {
+  background-color: red;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  /* transform: translateX(-10px); */
+  position: relative;
+  /* right: 10px; */
+}
